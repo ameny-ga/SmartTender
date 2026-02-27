@@ -1,0 +1,108 @@
+CURRICULUM VITAE
+Name: Alice Martin
+Title: Senior Cloud & DevOps Engineer
+Email: alice.martin@email.com
+Location: Paris, France
+LinkedIn: linkedin.com/in/alice-martin-devops
+
+--- PROFESSIONAL SUMMARY ---
+
+Senior Cloud and DevOps Engineer with 7 years of experience designing, deploying,
+and maintaining cloud-native infrastructure on Azure and AWS. Deep expertise in
+Kubernetes, Docker, CI/CD pipeline automation, and Infrastructure as Code.
+Passionate about DevSecOps practices and building reliable, scalable systems.
+Fluent in English and French. Strong Agile practitioner.
+
+--- TECHNICAL SKILLS ---
+
+Cloud Platforms:
+- Microsoft Azure (AKS, Azure DevOps, Azure Monitor, Azure Functions, ARM templates)
+- Amazon Web Services (EKS, EC2, S3, CloudWatch, Lambda, IAM, VPC)
+- Google Cloud Platform (GKE – basic familiarity)
+
+Containerization and Orchestration:
+- Docker (advanced): image optimization, multi-stage builds, Docker Compose
+- Kubernetes (advanced): AKS, EKS, Helm charts, RBAC, auto-scaling, network policies
+- Service Mesh: Istio (service discovery, traffic management, mTLS)
+
+CI/CD and DevOps Toolchain:
+- Jenkins, GitLab CI, GitHub Actions — pipeline design, parallel stages, caching
+- ArgoCD for GitOps continuous delivery
+- SonarQube for code quality gates
+- JFrog Artifactory for artifact management
+
+Infrastructure as Code:
+- Terraform (advanced): modules, remote state, workspaces, provider configuration
+- Ansible: playbooks, roles, inventory management
+- Helm: chart authoring and customization
+
+Security:
+- HashiCorp Vault for secrets management
+- Trivy and OWASP ZAP for vulnerability scanning
+- GDPR compliance implementation for cloud-hosted data
+- DevSecOps integration in CI/CD pipelines
+
+Monitoring and Observability:
+- Prometheus + Grafana stack: custom dashboards, alerting rules, recording rules
+- ELK Stack: Elasticsearch, Logstash, Kibana for centralized logging
+- Distributed tracing: Jaeger
+
+Programming and Scripting:
+- Python (automation scripts, Lambda functions, data processing)
+- Bash, PowerShell, YAML, JSON
+- Git (mandatory — branching strategies, code review workflows)
+
+Networking:
+- VPN, DNS, Load Balancers, CDN, firewall rules
+- Virtual networks, subnets, security groups
+
+--- PROFESSIONAL EXPERIENCE ---
+
+Senior DevOps Engineer — TechCloud Consulting, Paris (2021–Present)
+- Led migration of 15 microservices from on-premises to Azure (AKS), achieving zero downtime
+- Designed and deployed Terraform modules for repeatable multi-region infrastructure provisioning
+- Built Jenkins and GitLab CI pipelines reducing deployment time from 2 hours to 12 minutes
+- Implemented Prometheus/Grafana monitoring with 99.9% uptime SLA compliance
+- Conducted GDPR compliance audit for cloud data handling procedures
+
+Cloud Infrastructure Engineer — DataSphere, Lyon (2018–2021)
+- Managed AWS infrastructure (EC2, S3, RDS, Lambda) for SaaS B2B platform
+- Containerized legacy Java applications using Docker, deployed to EKS
+- Automated infrastructure provisioning with Terraform and Ansible
+- Set up ELK Stack for centralized logging across 50+ services
+
+Junior DevOps Engineer — Nexus IT, Marseille (2016–2018)
+- Maintained Linux servers (Ubuntu, RHEL), performed system administration tasks
+- Wrote Python and Bash automation scripts for backup and monitoring
+- Assisted in setting up Jenkins CI pipelines for internal projects
+
+--- EDUCATION ---
+
+Master's Degree in Computer Science (Networks and Distributed Systems)
+University of Lyon — 2016
+
+Bachelor's Degree in Information Technology
+University of Marseille — 2014
+
+--- CERTIFICATIONS ---
+
+- AWS Certified Solutions Architect – Associate (2022)
+- Microsoft Azure Solutions Architect Expert (AZ-305) (2021)
+- Certified Kubernetes Administrator (CKA) (2020)
+- HashiCorp Terraform Associate (2022)
+
+--- LANGUAGES ---
+
+French: Native
+English: Professional (C1)
+Spanish: Conversational (B1)
+
+--- PROJECT REFERENCES ---
+
+1. Cloud Migration — EuroPublic Agency (2022–2023)
+   Migrated on-premises ERP to Azure with Terraform IaC, Kubernetes orchestration,
+   CI/CD via Azure DevOps, and ELK logging. Full GDPR compliance implemented.
+
+2. DevSecOps Pipeline — FinSecure Bank (2021–2022)
+   Built end-to-end DevSecOps pipeline with SonarQube, Trivy, Vault, and GitLab CI
+   for a banking application processing 1M+ daily transactions.

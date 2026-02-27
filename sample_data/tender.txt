@@ -1,0 +1,103 @@
+INVITATION TO TENDER — IT SERVICES CONTRACT
+Reference: ITT-2024-CLOUD-DEVOPS-047
+Contracting Authority: European Digital Agency (EDA)
+Publication Date: January 2024
+Deadline for Submission: March 2024
+
+--- SECTION 1: SUBJECT OF THE CONTRACT ---
+
+The European Digital Agency invites qualified IT consulting firms and individual contractors
+to submit their offers for the provision of Cloud Infrastructure and DevOps Engineering Services.
+
+The selected candidates will be responsible for migrating the agency's existing on-premises
+infrastructure to a hybrid cloud environment (Azure and AWS), while establishing a robust
+CI/CD pipeline and container orchestration platform.
+
+--- SECTION 2: SCOPE OF WORK ---
+
+The contractor shall deliver the following services:
+
+1. CLOUD INFRASTRUCTURE DESIGN AND MIGRATION
+   - Assess current on-premises infrastructure (servers, network, storage)
+   - Design target architecture on Microsoft Azure and Amazon Web Services (AWS)
+   - Execute phased migration with zero downtime strategy
+   - Implement Infrastructure as Code (IaC) using Terraform and Ansible
+   - Configure virtual networks, subnets, security groups, and IAM policies
+   - Set up cloud monitoring with Azure Monitor and AWS CloudWatch
+
+2. CONTAINERIZATION AND ORCHESTRATION
+   - Containerize existing applications using Docker
+   - Deploy and manage Kubernetes clusters (AKS on Azure, EKS on AWS)
+   - Implement Helm charts for application deployment
+   - Configure auto-scaling policies and resource quotas
+
+3. CI/CD PIPELINE IMPLEMENTATION
+   - Design and implement CI/CD pipelines using Jenkins and GitLab CI
+   - Integrate automated testing (unit, integration, regression)
+   - Configure artifact management with JFrog Artifactory or Nexus
+   - Implement GitOps workflows using ArgoCD or Flux
+   - Set up code quality gates using SonarQube
+
+4. SECURITY AND COMPLIANCE
+   - Implement DevSecOps practices throughout the pipeline
+   - Configure vulnerability scanning with Trivy and OWASP ZAP
+   - Ensure GDPR compliance for data handling
+   - Set up secrets management using HashiCorp Vault
+
+5. MONITORING AND OBSERVABILITY
+   - Deploy Prometheus and Grafana for metrics collection and visualization
+   - Implement centralized logging with ELK Stack (Elasticsearch, Logstash, Kibana)
+   - Set up distributed tracing with Jaeger or Zipkin
+   - Define SLAs, SLOs, and alerting thresholds
+
+--- SECTION 3: REQUIRED SKILLS AND QUALIFICATIONS ---
+
+Mandatory Technical Skills:
+- Minimum 3 years of experience with cloud platforms (Azure, AWS, or GCP)
+- Proficiency in Docker and Kubernetes (CKA certification preferred)
+- Hands-on experience with CI/CD tools: Jenkins, GitLab CI, GitHub Actions
+- Infrastructure as Code: Terraform (mandatory), Ansible (desirable)
+- Scripting and automation: Python, Bash, PowerShell
+- Linux system administration (RHEL, Ubuntu)
+- Networking fundamentals: VPN, DNS, Load Balancers, CDN
+- Version control: Git (mandatory)
+
+Desirable Technical Skills:
+- Experience with service mesh technologies (Istio, Linkerd)
+- Familiarity with serverless architectures (AWS Lambda, Azure Functions)
+- Knowledge of data pipelines and streaming (Kafka, Apache Spark)
+- Machine learning model deployment (MLOps, Kubeflow)
+- Database administration: PostgreSQL, Redis, MongoDB
+
+Soft Skills Requirements:
+- Excellent written and verbal communication in English
+- Agile project management experience (Scrum, Kanban)
+- Ability to work in a distributed, multicultural team
+- Problem-solving mindset and proactive attitude
+- Strong documentation practices
+
+Certifications (advantageous):
+- AWS Certified Solutions Architect
+- Microsoft Azure Solutions Architect Expert
+- Certified Kubernetes Administrator (CKA)
+- HashiCorp Terraform Associate
+
+--- SECTION 4: CONTRACT DETAILS ---
+
+Duration: 12 months, renewable up to 3 years
+Location: Remote with occasional on-site visits (Brussels, Belgium)
+Type: Service contract — individual consultants or consulting firms
+Daily Rate Budget: EUR 600–900 per day (depending on seniority)
+
+--- SECTION 5: SUBMISSION REQUIREMENTS ---
+
+Candidates must submit:
+- Updated curriculum vitae (CV) in structured format
+- Technical proposal describing the approach and methodology
+- References from at least two previous similar projects
+- Proof of relevant certifications
+
+Evaluation Criteria:
+- Technical qualification: 60%
+- Relevant experience: 30%
+- Communication and presentation: 10%

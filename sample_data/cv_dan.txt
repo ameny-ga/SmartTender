@@ -1,0 +1,84 @@
+CURRICULUM VITAE
+Name: Dan Kowalski
+Title: Junior Web Developer
+Email: dan.kowalski@email.com
+Location: Warsaw, Poland
+
+--- PROFESSIONAL SUMMARY ---
+
+Enthusiastic junior web developer with 1.5 years of experience building
+frontend and simple backend web applications. Proficient in JavaScript,
+React, HTML, CSS, and basic Node.js. Currently learning Python and
+cloud fundamentals. Looking for opportunities to grow into full-stack
+or backend development roles. Limited exposure to cloud technologies
+and DevOps practices.
+
+--- TECHNICAL SKILLS ---
+
+Frontend Development:
+- JavaScript (ES6+): DOM manipulation, asynchronous programming, fetch API
+- React.js: component-based architecture, hooks, state management (useState, useEffect)
+- HTML5, CSS3, responsive design, Bootstrap
+- UI/UX basics: Figma prototypes, accessibility guidelines
+
+Backend Development (basic):
+- Node.js and Express.js: REST API development (basic)
+- PHP (legacy projects): basic CRUD operations
+- SQL: MySQL database queries, basic joins, indexing
+
+Version Control:
+- Git and GitHub: branching, pull requests, code review basics
+
+Tools:
+- VS Code, Chrome DevTools, Postman
+- npm, webpack (basic configuration)
+- Linux terminal (basic file navigation, SSH commands)
+- Docker (basic): docker run and docker-compose up for local development only
+
+Learning in Progress:
+- Python scripting (beginner: loops, functions, file I/O)
+- AWS fundamentals (studying for Cloud Practitioner exam)
+- REST API design principles
+
+--- PROFESSIONAL EXPERIENCE ---
+
+Junior Front-End Developer — WebSpark Agency, Warsaw (2022–Present)
+- Developed responsive landing pages and admin dashboards in React
+- Integrated REST APIs from backend services into React frontend components
+- Fixed cross-browser compatibility bugs in legacy JavaScript codebase
+- Participated in daily standups and biweekly sprint reviews
+
+Intern Web Developer — PixelCraft Studio, Krakow (Summer 2022)
+- Built 3 static websites for small business clients using HTML, CSS, JavaScript
+- Assisted senior developers in debugging Node.js backend issues
+- Wrote basic SQL queries to retrieve and display product data
+
+--- EDUCATION ---
+
+Bachelor's Degree in Computer Science (in progress — Year 3)
+Warsaw University of Technology — Expected 2024
+
+Relevant Coursework:
+- Algorithms and Data Structures
+- Database Systems (SQL)
+- Introduction to Operating Systems (Linux)
+- Computer Networks (basic TCP/IP, HTTP)
+
+--- CERTIFICATIONS ---
+
+- freeCodeCamp Responsive Web Design Certification (2021)
+- Udemy: "The Complete JavaScript Course" — completed (2022)
+- Udemy: "AWS Cloud Practitioner" — in progress (2023)
+
+--- LANGUAGES ---
+
+Polish: Native
+English: Intermediate (B2)
+
+--- PROJECTS ---
+
+1. Student Budget Tracker — React + Node.js web app
+   Personal project: expense tracking app with local storage and basic REST API.
+
+2. Portfolio Website — HTML/CSS/JS
+   Static personal portfolio showcasing web development projects.

@@ -1,0 +1,89 @@
+CURRICULUM VITAE
+Name: Bob Nguyen
+Title: AI/ML Engineer
+Email: bob.nguyen@email.com
+Location: Amsterdam, Netherlands
+
+--- PROFESSIONAL SUMMARY ---
+
+AI/ML Engineer with 5 years of experience building machine learning models,
+data pipelines, and MLOps platforms. Expertise in Python, TensorFlow, PyTorch,
+and cloud-based ML deployment. Comfortable working in Agile teams. Some exposure
+to Docker and Kubernetes for model serving, but primary focus is on data science
+and AI product development. Limited infrastructure experience.
+
+--- TECHNICAL SKILLS ---
+
+Machine Learning and AI:
+- Python (advanced): NumPy, Pandas, Scikit-learn, TensorFlow, PyTorch
+- NLP: Transformers (BERT, GPT), SpaCy, NLTK, TF-IDF vectorization
+- Computer vision: OpenCV, PIL, Detectron2
+- Model training, evaluation, hyperparameter tuning, cross-validation
+- Explainability: SHAP, LIME, feature importance
+
+MLOps and Deployment:
+- Kubeflow for ML pipeline orchestration
+- MLflow for experiment tracking and model registry
+- Docker (intermediate): containerizing ML models for serving
+- Kubernetes (basic): basic pod management, aware of AKS and EKS concepts
+- AWS SageMaker for managed model training and deployment
+- Azure Machine Learning Studio
+
+Data Engineering:
+- Apache Spark (PySpark) for large-scale data processing
+- Kafka for streaming data pipelines
+- SQL (PostgreSQL, MySQL), NoSQL (MongoDB, DynamoDB)
+- ETL pipeline design with Airflow
+
+Scripting and Tools:
+- Python, Bash (basic)
+- Git, GitHub
+- Jupyter Notebooks, VS Code, PyCharm
+- Grafana (read-only dashboards for ML metrics)
+
+--- PROFESSIONAL EXPERIENCE ---
+
+Senior ML Engineer — AIVentures B.V., Amsterdam (2021–Present)
+- Built NLP models for text classification and named entity recognition deployed on AWS SageMaker
+- Designed MLOps pipeline with MLflow and Kubeflow on Kubernetes for model versioning
+- Implemented data streaming pipeline with Kafka and Spark for real-time predictions
+- Containerized ML models using Docker for REST API serving (FastAPI)
+
+Data Scientist — InsightLab, Rotterdam (2019–2021)
+- Developed recommendation systems using collaborative filtering and matrix factorization
+- Built time-series forecasting models for sales prediction
+- Worked within Scrum team, delivered bi-weekly sprint demos
+- Used PostgreSQL and MongoDB for data storage and feature stores
+
+Junior Data Analyst — StatCore, Utrecht (2018–2019)
+- Data cleaning, exploratory analysis, and visualization with Pandas and Matplotlib
+- Wrote Python scripts to automate reporting pipelines
+
+--- EDUCATION ---
+
+Master's Degree in Artificial Intelligence
+Delft University of Technology — 2018
+
+Bachelor's Degree in Mathematics and Statistics
+University of Amsterdam — 2016
+
+--- CERTIFICATIONS ---
+
+- AWS Certified Machine Learning – Specialty (2022)
+- Google Professional Data Engineer (2021)
+- Coursera Deep Learning Specialization (Andrew Ng) — 2020
+
+--- LANGUAGES ---
+
+Dutch: Native
+English: Professional (C1)
+French: Basic (A2)
+
+--- PROJECT REFERENCES ---
+
+1. NLP Classification Platform — EuroHealth Portal (2022)
+   Built multilingual text classification pipeline using BERT fine-tuning,
+   deployed as REST API in Docker containers on AWS SageMaker.
+
+2. Real-time Fraud Detection — PayFlow (2021)
+   Designed streaming ML pipeline with Kafka and PySpark, model serving with MLflow.

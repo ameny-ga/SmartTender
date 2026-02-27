@@ -1,0 +1,88 @@
+CURRICULUM VITAE
+Name: Eve Dupont
+Title: Backend Engineer & Data Platform Specialist
+Email: eve.dupont@email.com
+Location: Toulouse, France
+
+--- PROFESSIONAL SUMMARY ---
+
+Backend Engineer with 4 years of experience in Python-based microservices,
+data platform engineering, and cloud-native application development. Solid skills
+in Docker, Linux, PostgreSQL, and Python. Moderate experience with Kubernetes
+and AWS. Comfortable working in Agile teams. Interested in expanding into
+full DevOps and platform engineering roles. Strong scripting and automation skills.
+
+--- TECHNICAL SKILLS ---
+
+Backend Development:
+- Python (advanced): FastAPI, Django REST framework, Celery, asyncio
+- REST API design, OpenAPI/Swagger documentation
+- Message queues: RabbitMQ, Redis (pub/sub and caching)
+- Microservices architecture: service decomposition, API gateway patterns
+
+Databases:
+- PostgreSQL (advanced): schema design, query optimization, indexing, replication
+- Redis: caching strategies, session management
+- MongoDB: document modeling, aggregation pipelines
+- Basic data warehouse concepts: BigQuery, Redshift (exposure)
+
+Cloud and Infrastructure:
+- Amazon Web Services (AWS): EC2, S3, RDS, Lambda (moderate experience)
+- Docker (advanced): multi-stage builds, Docker Compose, containerizing Python services
+- Kubernetes (intermediate): pod management, deployments, services, ConfigMaps, basic Helm
+- Linux (advanced): RHEL and Ubuntu system administration, cron jobs, systemd
+
+CI/CD and Automation:
+- GitHub Actions and GitLab CI (intermediate): pipeline configuration, automated testing
+- Basic Jenkins: knows pipeline syntax, contributed to existing pipelines
+- Python scripting for automation: deployment scripts, monitoring scripts, data ingestion
+
+Monitoring:
+- Prometheus (basic metrics exposition in Python microservices)
+- Grafana (read dashboards and configure basic alerts)
+- ELK Stack: Elasticsearch integration for log shipping from Python apps
+
+Security:
+- Basic OWASP security practices in API development
+- Environment-based secrets management (.env, basic Vault familiarity)
+
+--- PROFESSIONAL EXPERIENCE ---
+
+Backend Engineer — DataStream Solutions, Toulouse (2021–Present)
+- Designed and maintained Python microservices (FastAPI) deployed on AWS EC2 and EKS
+- Built ETL pipelines using Python and Airflow for near-real-time data ingestion
+- Containerized all services using Docker; contributed to Helm chart configuration
+- Configured GitHub Actions CI/CD pipelines for automated test and deployment workflows
+- Integrated PostgreSQL replication and Redis caching, reducing API response time by 60%
+- Deployed Prometheus metrics endpoints in all services; configured Grafana alerts
+
+Junior Backend Developer — SoftEdge, Bordeaux (2019–2021)
+- Developed REST APIs in Django REST Framework for e-commerce platform
+- Wrote Python automation scripts for scheduled reporting and data export
+- Maintained PostgreSQL and MongoDB databases, optimized slow queries
+- Participated in Agile sprints, daily standups, and biweekly retrospectives
+
+--- EDUCATION ---
+
+Engineering Degree in Computer Science (Networks and Software)
+INSA Toulouse — 2019
+
+--- CERTIFICATIONS ---
+
+- AWS Certified Developer – Associate (2022)
+- Docker Certified Associate (DCA) (2021)
+
+--- LANGUAGES ---
+
+French: Native
+English: Professional (C1)
+
+--- PROJECT REFERENCES ---
+
+1. Data Ingestion Platform — AgriTech Company (2022–2023)
+   Built Python/FastAPI microservices on AWS EKS with Docker containers,
+   CI/CD via GitHub Actions, PostgreSQL backend, Prometheus + Grafana monitoring.
+
+2. Real-time Notification Engine — RetailPro (2021)
+   Developed async Python service with RabbitMQ, Redis, and automated deployment
+   via GitLab CI. Improved notification delivery latency from 5s to 200ms.

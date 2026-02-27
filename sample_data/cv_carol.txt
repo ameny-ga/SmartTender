@@ -1,0 +1,95 @@
+CURRICULUM VITAE
+Name: Carol Schmidt
+Title: IT Project Manager — Cloud Transformation
+Email: carol.schmidt@email.com
+Location: Berlin, Germany
+
+--- PROFESSIONAL SUMMARY ---
+
+Certified Project Manager with 8 years of experience leading complex IT
+transformation programs in cloud environments. Expert in Agile (Scrum, SAFe, Kanban)
+and traditional project management methodologies. Strong background in coordinating
+cross-functional DevOps teams, managing CI/CD delivery programs, and ensuring
+GDPR compliance for cloud-based projects. Excellent communicator and stakeholder
+manager. Technically proficient but not a hands-on engineer.
+
+--- TECHNICAL SKILLS (Functional Knowledge) ---
+
+Cloud and Infrastructure (management level):
+- Familiarity with Azure, AWS, and GCP cloud services and pricing
+- Understanding of Kubernetes, Docker, and microservices architecture
+- Experience managing infrastructure migration projects
+- Knowledge of Terraform and Ansible workflows (coordination, not coding)
+
+DevOps and Delivery:
+- Skilled in managing CI/CD program delivery (Jenkins, GitLab CI, GitHub Actions)
+- GitOps methodology understanding (ArgoCD, Flux)
+- Monitoring and reporting with Grafana dashboards
+- Document review of SLAs, SLOs, and system architecture designs
+
+Project Management Tools:
+- Jira, Confluence, MS Project, Azure DevOps Boards
+- Risk management frameworks, budget control, resource planning
+- Agile ceremonies: sprint planning, retrospectives, daily standups, reviews
+
+Security and Compliance:
+- GDPR compliance project lead experience
+- Experience coordinating DevSecOps audits
+- Familiarity with ISO 27001 requirements for IT systems
+
+Communication:
+- Stakeholder management at C-level
+- Strong written and verbal communication in English, German, French
+- Public speaking and workshop facilitation
+
+--- PROFESSIONAL EXPERIENCE ---
+
+Senior IT Project Manager — CloudForge Consulting, Berlin (2020–Present)
+- Managed EUR 2M cloud migration program for public sector client (15 applications to Azure)
+- Coordinated a cross-functional team of 12 engineers: cloud architects, DevOps, QA, security
+- Drove on-time delivery of CI/CD pipeline project (Jenkins + ArgoCD) for 3 microservices teams
+- Led GDPR compliance certification process for cloud infrastructure
+- Reported directly to CTO and European Commission representative
+
+IT Program Manager — GlobalSystems AG, Munich (2017–2020)
+- Managed Agile transformation project for 200-person engineering department
+- Coordinated Kubernetes adoption roadmap and training program
+- Oversaw deployment of ELK Stack monitoring across 8 business units
+- Delivered SaaS migration on AWS within budget and 2 weeks ahead of schedule
+
+Project Coordinator — TechBridge GmbH, Hamburg (2015–2017)
+- Assisted in project planning for Linux server migration initiatives
+- Managed documentation and stakeholder communication for infrastructure projects
+- Maintained project schedules in MS Project and Jira
+
+--- EDUCATION ---
+
+Master's Degree in Information Systems Management
+University of Mannheim — 2015
+
+Bachelor's Degree in Business Informatics
+University of Stuttgart — 2013
+
+--- CERTIFICATIONS ---
+
+- PMP (Project Management Professional) — PMI (2018)
+- SAFe 5 Program Consultant (SPC) — Scaled Agile (2020)
+- Certified Scrum Master (CSM) — Scrum Alliance (2017)
+- PRINCE2 Practitioner — AXELOS (2016)
+- AWS Cloud Practitioner — Amazon (2021)
+
+--- LANGUAGES ---
+
+German: Native
+English: Professional (C2)
+French: Professional (B2)
+
+--- PROJECT REFERENCES ---
+
+1. Azure Cloud Migration — Federal Ministry of Interior (2022–2023)
+   Program Manager for EUR 2M migration of 15 government applications to Azure.
+   Coordinated DevOps team of 12, delivered on schedule and full GDPR compliance.
+
+2. Agile Transformation — European Bank for Reconstruction (2020–2021)
+   Led Agile transformation for 150-person IT department, introduced Scrum and Kanban,
+   coordinated Kubernetes and CI/CD adoption roadmap.
